@@ -1,0 +1,835 @@
+============================================================
+Timestamp : 2026-07-01 21:08:20
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 88.7
+Reasons : []
+ML Prediction : Source Code
+Recommended Action : BLOCK
+============================================================
+
+============================================================
+Timestamp : 2026-07-01 21:08:26
+Sensitive : False
+Risk Score : 0
+Risk Level : Low
+Confidence : 100.0
+Reasons : []
+ML Prediction : Normal Text
+Recommended Action : ALLOW
+============================================================
+
+============================================================
+Timestamp : 2026-07-01 21:08:31
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 88.7
+Reasons : []
+ML Prediction : Source Code
+Recommended Action : BLOCK
+============================================================
+
+============================================================
+Timestamp : 2026-07-01 21:08:35
+Sensitive : False
+Risk Score : 0
+Risk Level : Low
+Confidence : 100.0
+Reasons : []
+ML Prediction : Normal Text
+Recommended Action : ALLOW
+============================================================
+
+============================================================
+Timestamp : 2026-07-01 21:08:50
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+Recommended Action : BLOCK
+============================================================
+
+============================================================
+Timestamp : 2026-07-01 21:09:00
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+Recommended Action : BLOCK
+============================================================
+
+============================================================
+Timestamp : 2026-07-01 21:09:06
+Sensitive : False
+Risk Score : 0
+Risk Level : Low
+Confidence : 99.89
+Reasons : []
+ML Prediction : Normal Text
+Recommended Action : ALLOW
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 16:10:37
+process_name : chrome.exe
+window_title : Central fork - Branch · Branch · Branch · Branch · Branch · Branch · Dataset Split and Vectorization - Google Chrome
+pid : 21524
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 88.7
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 16:10:38
+process_name : chrome.exe
+window_title : Central fork - Branch · Branch · Branch · Branch · Branch · Branch · Dataset Split and Vectorization - Google Chrome
+pid : 21524
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+Sensitive : False
+Risk Score : 0
+Risk Level : Low
+Confidence : 100.0
+Reasons : []
+ML Prediction : Normal Text
+decision : ALLOW
+reason : No sensitive behaviour detected.
+risk_level : Low
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 16:10:49
+process_name : chrome.exe
+window_title : Central fork - Branch · Branch · Branch · Branch · Branch · Branch · Dataset Split and Vectorization - Google Chrome
+pid : 21524
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 16:11:17
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  monitor.py
+pid : 4636
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:16:14
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  monitor.py
+pid : 4636
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 88.7
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:16:33
+process_name : chrome.exe
+window_title : Central fork - Branch · Branch · Branch · Branch · Branch · Branch · Branch · Dataset Split and Vectorization - Google Chrome
+pid : 21524
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+Sensitive : False
+Risk Score : 0
+Risk Level : Low
+Confidence : 100.0
+Reasons : []
+ML Prediction : Normal Text
+decision : ALLOW
+reason : No sensitive behaviour detected.
+risk_level : Low
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:16:38
+process_name : chrome.exe
+window_title : Central fork - Branch · Branch · Branch · Branch · Branch · Branch · Branch · Dataset Split and Vectorization - Google Chrome
+pid : 21524
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:16:46
+process_name : chrome.exe
+window_title : Central fork - Branch · Branch · Branch · Branch · Branch · Branch · Branch · Dataset Split and Vectorization - Google Chrome
+pid : 21524
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+Sensitive : True
+Risk Score : 80
+Risk Level : Critical
+Confidence : 100.0
+Reasons : ['Password']
+ML Prediction : Source Code
+decision : BLOCK
+reason : Sensitive information detected.
+risk_level : Critical
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:16:55
+process_name : chrome.exe
+window_title : Central fork - Branch · Branch · Branch · Branch · Branch · Branch · Branch · Dataset Split and Vectorization - Google Chrome
+pid : 21524
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 59.79
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:21:51
+process_name : Code.exe
+window_title : ● decision_engine.py - DLP_Project - Visual Studio Code
+pid : 23288
+exe_path : C:\Users\vaidehi Edaki\AppData\Local\Programs\Microsoft VS Code\Code.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:22:53
+process_name : chrome.exe
+window_title : Central fork - Branch · Branch · Branch · Branch · Branch · Branch · Branch · Dataset Split and Vectorization - Google Chrome
+pid : 21524
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:23:36
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  monitor.py
+pid : 4636
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:27:19
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  monitor.py
+pid : 4636
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:27:21
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  monitor.py
+pid : 4636
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 18:57:35
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  monitor.py
+pid : 4636
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-03 21:17:14
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  monitor.py
+pid : 4636
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+Sensitive : True
+Risk Score : 60
+Risk Level : High
+Confidence : 100.0
+Reasons : []
+ML Prediction : Source Code
+decision : WARN
+reason : Review before allowing.
+risk_level : Medium
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:34:04
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  controller.py
+pid : 17688
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+ml_prediction : 1
+ml_confidence : 99.43
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : WARN
+risk_level : High
+decision_score : 99.43
+reason : Potential sensitive information detected.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:34:17
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 0
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 0
+prediction_label : Normal Text
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : High confidence sensitive data with contextual risk.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:38:33
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  controller.py
+pid : 29736
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+ml_prediction : 1
+ml_confidence : 99.43
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : WARN
+risk_level : High
+decision_score : 99.43
+reason : Potential sensitive information detected.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:38:50
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  controller.py
+pid : 29736
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : High confidence sensitive data with contextual risk.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:39:42
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 99.81
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : WARN
+risk_level : High
+decision_score : 99.81
+reason : Potential sensitive information detected.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:40:39
+process_name : Code.exe
+window_title : monitor.py - DLP_Project - Visual Studio Code
+pid : 24072
+exe_path : C:\Users\vaidehi Edaki\AppData\Local\Programs\Microsoft VS Code\Code.exe
+decision : ALLOW
+risk_level : Trusted
+decision_score : 0
+reason : Trusted development application.
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:42:08
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - python  controller.py
+pid : 29736
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+ml_prediction : 1
+ml_confidence : 98.3
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : WARN
+risk_level : High
+decision_score : 98.3
+reason : Potential sensitive information detected.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:43:17
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - py  monitor.py
+pid : 12984
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+ml_prediction : 1
+ml_confidence : 98.3
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : WARN
+risk_level : High
+decision_score : 98.3
+reason : Potential sensitive information detected.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:43:21
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 0
+ml_confidence : 97.78
+rule_matches : []
+risk_score : 0
+prediction_label : Normal Text
+decision : WARN
+risk_level : High
+decision_score : 97.78
+reason : Potential sensitive information detected.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:43:30
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 0
+ml_confidence : 97.16
+rule_matches : []
+risk_score : 0
+prediction_label : Normal Text
+decision : WARN
+risk_level : High
+decision_score : 97.16
+reason : Potential sensitive information detected.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:43:34
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : High confidence sensitive data with contextual risk.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:44:12
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - py  monitor.py
+pid : 12984
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : High confidence sensitive data with contextual risk.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:44:49
+process_name : WindowsTerminal.exe
+window_title : Command Prompt - py  monitor.py
+pid : 12984
+exe_path : C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.24.11321.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : High confidence sensitive data with contextual risk.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:47:28
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : High confidence sensitive data with contextual risk.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:52:55
+process_name : Code.exe
+window_title : communication_detector.py - DLP_Project - Visual Studio Code
+pid : 24072
+exe_path : C:\Users\vaidehi Edaki\AppData\Local\Programs\Microsoft VS Code\Code.exe
+decision : ALLOW
+risk_level : Trusted
+decision_score : 0
+reason : Trusted development application.
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:55:39
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : High confidence sensitive data with contextual risk.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:57:00
+process_name : Code.exe
+window_title : communication_detector.py - DLP_Project - Visual Studio Code
+pid : 24072
+exe_path : C:\Users\vaidehi Edaki\AppData\Local\Programs\Microsoft VS Code\Code.exe
+decision : ALLOW
+risk_level : Trusted
+decision_score : 0
+reason : Trusted development application.
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:59:12
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : High confidence sensitive data with contextual risk.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 15:59:59
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 98.3
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 98.3
+reason : Sensitive content detected with very high confidence.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 16:37:36
+process_name : cmd.exe
+window_title : Administrator: Command Prompt - py  controller.py
+pid : 21392
+exe_path : C:\Windows\System32\cmd.exe
+ml_prediction : 1
+ml_confidence : 99.81
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 99.81
+reason : Sensitive content detected with very high confidence.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 16:37:45
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 0
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 0
+prediction_label : Normal Text
+decision : ALLOW
+risk_level : Low
+decision_score : 0
+reason : No significant risk detected.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 16:38:06
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : Sensitive content detected with very high confidence.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 16:38:40
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : Sensitive content detected with very high confidence.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 16:40:24
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : ['API Key']
+risk_score : 80
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100
+reason : Sensitive content detected with very high confidence.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 16:40:30
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 80.1
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : WARN
+risk_level : High
+decision_score : 80.1
+reason : Potential sensitive information detected.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 16:40:34
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : ['Password']
+risk_score : 80
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100
+reason : Sensitive content detected with very high confidence.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 16:42:19
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : ['Password']
+risk_score : 80
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100
+reason : Sensitive content detected with very high confidence.
+communication : []
+============================================================
+
+============================================================
+Timestamp : 2026-07-06 16:43:17
+process_name : chrome.exe
+window_title : ChatGPT - codes - Google Chrome
+pid : 26544
+exe_path : C:\Program Files\Google\Chrome\Application\chrome.exe
+ml_prediction : 1
+ml_confidence : 100.0
+rule_matches : []
+risk_score : 60
+prediction_label : Source Code
+decision : BLOCK
+risk_level : Critical
+decision_score : 100.0
+reason : Sensitive content detected with very high confidence.
+communication : []
+============================================================
+
